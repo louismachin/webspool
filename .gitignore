@@ -1,0 +1,12 @@
+
+# Binaries
+webspool
+webspool.exe
+# macOS app bundle
+WebSpool.app
+# Go
+go.sum
+# macOS
+.DS_Store
+# Temp files
+*.tmp

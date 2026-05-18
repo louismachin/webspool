@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+
+<!--
+  Merge this into your app bundle's Info.plist (Contents/Info.plist).
+
+  After placing the .app in /Applications, macOS registers the handler
+  automatically. You can also force-register without rebooting:
+
+      /System/Library/Frameworks/CoreServices.framework/Frameworks/\
+        LaunchServices.framework/Support/lsregister \
+        -f /Applications/Webspool.app
+
+  Test it from Terminal:
+      open "webspool://example.com/myfile.pdf"
+-->
+
+<plist version="1.0">
+<dict>
+
+  <key>CFBundleName</key>
+  <string>Webspool</string>
+
+  <key>CFBundleIdentifier</key>
+  <string>com.yourcompany.webspool</string>
+
+  <key>CFBundleVersion</key>
+  <string>1.0.0</string>
+
+  <key>CFBundleExecutable</key>
+  <string>webspool</string>
+
+  <key>CFBundleURLTypes</key>
+  <array>
+    <dict>
+      <key>CFBundleURLName</key>
+      <string>com.yourcompany.webspool</string>
+
+      <key>CFBundleURLSchemes</key>
+      <array>
+        <string>webspool</string>
+      </array>
+    </dict>
+  </array>
+
+  <key>LSMinimumSystemVersion</key>
+  <string>10.13</string>
+
+  <key>NSHighResolutionCapable</key>
+  <true/>
+
+</dict>
+</plist>

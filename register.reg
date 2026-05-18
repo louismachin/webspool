@@ -1,0 +1,19 @@
+; Webspool protocol handler registration for Windows.
+; Run this script with regedit /s register.reg  (or double-click it)
+; Replace the path below with your actual install location.
+
+Windows Registry Editor Version 5.00
+
+[HKEY_CLASSES_ROOT\webspool]
+@="URL:Webspool Print Protocol"
+"URL Protocol"=""
+
+[HKEY_CLASSES_ROOT\webspool\DefaultIcon]
+@="C:\\Program Files\\Webspool\\webspool.exe,0"
+
+[HKEY_CLASSES_ROOT\webspool\shell]
+
+[HKEY_CLASSES_ROOT\webspool\shell\open]
+
+[HKEY_CLASSES_ROOT\webspool\shell\open\command]
+@="\"C:\\Program Files\\Webspool\\webspool.exe\" \"%1\""
